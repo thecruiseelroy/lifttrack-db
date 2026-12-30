@@ -1,0 +1,353 @@
+[
+  {
+    "id": "gh_quads_pendulum",
+    "name": "Quads & Pendulum Hypertrophy",
+    "description": "Synced from GitHub \u2014 Pendulum Squat, RDL & Leg Extension",
+    "exercises": [
+      {
+        "id": "ex_pendulum_1",
+        "customName": "Pendulum Squat",
+        "trackingType": "SQUAT",
+        "restSeconds": 120,
+        "notes": "",
+        "sets": [
+          {
+            "setNumber": 1,
+            "targetReps": 10,
+            "targetLoadKg": 60.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 2,
+            "targetReps": 8,
+            "targetLoadKg": 80.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 3,
+            "targetReps": 8,
+            "targetLoadKg": 80.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          }
+        ]
+      },
+      {
+        "id": "ex_rdl_2",
+        "customName": "Romanian Deadlift",
+        "trackingType": "DEADLIFT",
+        "restSeconds": 120,
+        "notes": "",
+        "sets": [
+          {
+            "setNumber": 1,
+            "targetReps": 10,
+            "targetLoadKg": 80.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 2,
+            "targetReps": 8,
+            "targetLoadKg": 100.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 3,
+            "targetReps": 8,
+            "targetLoadKg": 100.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          }
+        ]
+      },
+      {
+        "id": "ex_legext_3",
+        "customName": "Leg Extension",
+        "trackingType": "MACHINE",
+        "restSeconds": 75,
+        "notes": "",
+        "sets": [
+          {
+            "setNumber": 1,
+            "targetReps": 12,
+            "targetLoadKg": 45.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 2,
+            "targetReps": 12,
+            "targetLoadKg": 50.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 3,
+            "targetReps": 10,
+            "targetLoadKg": 55.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gh_barbell_sbd",
+    "name": "Barbell Strength (SBD)",
+    "description": "Synced from GitHub \u2014 Squat, Bench & Deadlift pyramid progression",
+    "exercises": [
+      {
+        "id": "ex_sq_1",
+        "customName": "Barbell Back Squat",
+        "trackingType": "SQUAT",
+        "restSeconds": 150,
+        "notes": "",
+        "sets": [
+          {
+            "setNumber": 1,
+            "targetReps": 8,
+            "targetLoadKg": 60.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 2,
+            "targetReps": 6,
+            "targetLoadKg": 80.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 3,
+            "targetReps": 5,
+            "targetLoadKg": 100.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          }
+        ]
+      },
+      {
+        "id": "ex_bp_2",
+        "customName": "Barbell Bench Press",
+        "trackingType": "BENCH",
+        "restSeconds": 120,
+        "notes": "",
+        "sets": [
+          {
+            "setNumber": 1,
+            "targetReps": 8,
+            "targetLoadKg": 60.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 2,
+            "targetReps": 6,
+            "targetLoadKg": 75.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 3,
+            "targetReps": 5,
+            "targetLoadKg": 85.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          }
+        ]
+      },
+      {
+        "id": "ex_dl_3",
+        "customName": "Conventional Deadlift",
+        "trackingType": "DEADLIFT",
+        "restSeconds": 180,
+        "notes": "",
+        "sets": [
+          {
+            "setNumber": 1,
+            "targetReps": 5,
+            "targetLoadKg": 100.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 2,
+            "targetReps": 5,
+            "targetLoadKg": 120.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 3,
+            "targetReps": 3,
+            "targetLoadKg": 140.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gh_upper_bodybuilding",
+    "name": "Upper Bodybuilding (Push/Pull/Arms)",
+    "description": "Synced from GitHub \u2014 Incline DB, Lat Pulldown & Bayesian Cable Curl",
+    "exercises": [
+      {
+        "id": "ex_inc_1",
+        "customName": "Incline Dumbbell Bench Press",
+        "trackingType": "BENCH",
+        "restSeconds": 90,
+        "notes": "",
+        "sets": [
+          {
+            "setNumber": 1,
+            "targetReps": 10,
+            "targetLoadKg": 24.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 2,
+            "targetReps": 10,
+            "targetLoadKg": 26.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 3,
+            "targetReps": 8,
+            "targetLoadKg": 28.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          }
+        ]
+      },
+      {
+        "id": "ex_lat_2",
+        "customName": "Lat Pulldown",
+        "trackingType": "MACHINE",
+        "restSeconds": 90,
+        "notes": "",
+        "sets": [
+          {
+            "setNumber": 1,
+            "targetReps": 12,
+            "targetLoadKg": 55.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 2,
+            "targetReps": 10,
+            "targetLoadKg": 60.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 3,
+            "targetReps": 10,
+            "targetLoadKg": 65.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          }
+        ]
+      },
+      {
+        "id": "ex_bay_3",
+        "customName": "Bayesian Cable Curl",
+        "trackingType": "MACHINE",
+        "restSeconds": 60,
+        "notes": "",
+        "sets": [
+          {
+            "setNumber": 1,
+            "targetReps": 12,
+            "targetLoadKg": 15.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 2,
+            "targetReps": 12,
+            "targetLoadKg": 15.0,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 3,
+            "targetReps": 10,
+            "targetLoadKg": 17.5,
+            "isBodyweight": false,
+            "targetVelocityMs": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gh_striking_athletic",
+    "name": "Athletic & Striking Speed",
+    "description": "Synced from GitHub \u2014 Explosive BW Squats + Kick / Strike speed rounds",
+    "exercises": [
+      {
+        "id": "ex_bwsq_1",
+        "customName": "Bodyweight Squat",
+        "trackingType": "SQUAT",
+        "restSeconds": 60,
+        "notes": "",
+        "sets": [
+          {
+            "setNumber": 1,
+            "targetReps": 12,
+            "targetLoadKg": 80.0,
+            "isBodyweight": true,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 2,
+            "targetReps": 12,
+            "targetLoadKg": 80.0,
+            "isBodyweight": true,
+            "targetVelocityMs": 0.0
+          }
+        ]
+      },
+      {
+        "id": "ex_kick_2",
+        "customName": "Kick / Strike Rounds",
+        "trackingType": "KICK_STRIKE",
+        "restSeconds": 60,
+        "notes": "",
+        "sets": [
+          {
+            "setNumber": 1,
+            "targetReps": 10,
+            "targetLoadKg": 80.0,
+            "isBodyweight": true,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 2,
+            "targetReps": 10,
+            "targetLoadKg": 80.0,
+            "isBodyweight": true,
+            "targetVelocityMs": 0.0
+          },
+          {
+            "setNumber": 3,
+            "targetReps": 10,
+            "targetLoadKg": 80.0,
+            "isBodyweight": true,
+            "targetVelocityMs": 0.0
+          }
+        ]
+      }
+    ]
+  }
+]
